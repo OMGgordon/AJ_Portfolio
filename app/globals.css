@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 6%;
+    --primary: 16 95% 55%;
+    --secondary: 32 100% 58%;
+    --accent-gold: 45 65% 55%;
+    --accent-green: 127 33% 36%;
+    --accent-blue: 202 97% 22%;
+    --muted: 0 0% 93%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-foreground;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .heading-h1 {
+    @apply font-space-grotesk text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight;
+  }
+
+  .heading-h2 {
+    @apply font-space-grotesk text-4xl sm:text-5xl lg:text-6xl font-bold;
+  }
+
+  .heading-h3 {
+    @apply font-space-grotesk text-2xl sm:text-3xl font-semibold;
+  }
+
+  .body-text {
+    @apply font-inter text-base sm:text-lg leading-relaxed;
+  }
+
+  .button-primary {
+    @apply px-6 py-3 bg-[#FA7921] text-white font-space-grotesk font-semibold rounded-full transition-all duration-300 hover:bg-[#FE9920] active:scale-95;
+  }
+
+  .button-secondary {
+    @apply px-6 py-3 border-2 border-black text-black font-space-grotesk font-semibold rounded-full transition-all duration-300 hover:bg-black hover:text-white active:scale-95;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
